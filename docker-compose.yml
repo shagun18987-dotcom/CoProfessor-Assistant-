@@ -1,0 +1,61 @@
+# Production-style stack.   docker compose up -d --build   ->  http://localhost:8080
+# Scale the API:           docker compose up -d --scale api=4 --scale worker=3
+# Monitoring (optional):   docker compose --profile observability up -d   ->  Prometheus :9090, Grafana :3000
+x-app-env: &app-env
+  ENV: prod
+  SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY in .env (openssl rand -hex 32)}
+  DATABASE_URL: postgresql+psycopg://coprof:${POSTGRES_PASSWORD:-coprof}@postgres:5432/coprof
+  VECTOR_STORE: qdrant
+  QDRANT_URL: http://qdrant:6333
+  REDIS_URL: redis://redis:6379/0
+  EMBEDDED_WORKER: "false"
+  LLM_PROVIDER: ${LLM_PROVIDER:-offline}
+  LLM_MODEL: ${LLM_MODEL:-}
+  LLM_API_KEY: ${LLM_API_KEY:-}
+  LLM_BASE_URL: ${LLM_BASE_URL:-}
+  EMBED_PROVIDER: ${EMBED_PROVIDER:-hashing}
+  EMBED_MODEL: ${EMBED_MODEL:-}
+  EMBED_DIM: ${EMBED_DIM:-768}
+  RERANKER: ${RERANKER:-lexical}
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: coprof, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-coprof}", POSTGRES_DB: coprof }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U coprof"], interval: 5s, timeout: 3s, retries: 10 }
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    volumes: [qdrant:/qdrant/storage]
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]   # rate-limit counters only; safe to lose
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment: *app-env
+    volumes: [uploads:/app/data]
+    depends_on: { postgres: { condition: service_healthy }, qdrant: { condition: service_started }, redis: { condition: service_started } }
+    deploy: { replicas: 2, resources: { limits: { cpus: "1.5", memory: 1g } } }
+  worker:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    command: ["python", "-m", "coprof.worker"]
+    environment: *app-env
+    volumes: [uploads:/app/data]
+    depends_on: { postgres: { condition: service_healthy }, qdrant: { condition: service_started } }
+    deploy: { replicas: 2 }
+  web:
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    ports: ["8080:80"]
+    depends_on: [api]
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    profiles: [observability]
+    volumes: ["./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["9090:9090"]
+  grafana:
+    image: grafana/grafana:11.3.1
+    profiles: [observability]
+    ports: ["3000:3000"]
+
+volumes: { pgdata: {}, qdrant: {}, uploads: {} }
+# NOTE: uploads must be a shared volume (or object storage) when api and worker run on different hosts.

@@ -1,0 +1,1052 @@
+{
+ "os": [
+  {
+   "question": "What is a process?",
+   "gold": "A process is a program in execution, together with its address space, open files and execution state.",
+   "topic": "Processes and Threads",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a program in execution, together with its address space,?",
+   "gold": "A process is a program in execution, together with its address space, open files and execution state.",
+   "topic": "Processes and Threads",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a thread?",
+   "gold": "A thread is the smallest unit of CPU scheduling and shares the address space and open files of its parent process.",
+   "topic": "Processes and Threads",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the smallest unit of CPU scheduling and shares the?",
+   "gold": "A thread is the smallest unit of CPU scheduling and shares the address space and open files of its parent process.",
+   "topic": "Processes and Threads",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a context switch?",
+   "gold": "A context switch is the act of saving the state of the running process and restoring the state of another so the CPU can be shared.",
+   "topic": "Processes and Threads",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the act of saving the state of the running?",
+   "gold": "A context switch is the act of saving the state of the running process and restoring the state of another so the CPU can be shared.",
+   "topic": "Processes and Threads",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the process control block?",
+   "gold": "The process control block is the kernel data structure that stores a process's state, program counter, registers and scheduling information.",
+   "topic": "Processes and Threads",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the kernel data structure that stores a process's state,?",
+   "gold": "The process control block is the kernel data structure that stores a process's state, program counter, registers and scheduling information.",
+   "topic": "Processes and Threads",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to processes and threads.",
+   "gold": "For example, a web browser may run one process per tab, while each tab uses several threads for rendering, networking and scripting.",
+   "topic": "Processes and Threads",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about processes and threads?",
+   "gold": "A common misconception is that threads are always faster than processes; threads are cheaper to create and switch, but shared memory introduces races that processes avoid.",
+   "topic": "Processes and Threads",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is cpu scheduling?",
+   "gold": "CPU scheduling is the decision of which ready process receives the processor next, made to improve utilization, throughput and response time.",
+   "topic": "CPU Scheduling",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the decision of which ready process receives the processor?",
+   "gold": "CPU scheduling is the decision of which ready process receives the processor next, made to improve utilization, throughput and response time.",
+   "topic": "CPU Scheduling",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is round-robin scheduling?",
+   "gold": "Round-robin scheduling is a preemptive policy that gives each ready process a fixed time quantum in circular order.",
+   "topic": "CPU Scheduling",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a preemptive policy that gives each ready process a?",
+   "gold": "Round-robin scheduling is a preemptive policy that gives each ready process a fixed time quantum in circular order.",
+   "topic": "CPU Scheduling",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is shortest job first?",
+   "gold": "Shortest job first is a policy that runs the process with the smallest next CPU burst and gives the minimum average waiting time when burst lengths are known.",
+   "topic": "CPU Scheduling",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a policy that runs the process with the smallest?",
+   "gold": "Shortest job first is a policy that runs the process with the smallest next CPU burst and gives the minimum average waiting time when burst lengths are known.",
+   "topic": "CPU Scheduling",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is starvation?",
+   "gold": "Starvation is a condition in which a ready process waits indefinitely because other processes are always chosen ahead of it.",
+   "topic": "CPU Scheduling",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a condition in which a ready process waits indefinitely?",
+   "gold": "Starvation is a condition in which a ready process waits indefinitely because other processes are always chosen ahead of it.",
+   "topic": "CPU Scheduling",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is turnaround time?",
+   "gold": "Turnaround time is the total time from the submission of a process until its completion.",
+   "topic": "CPU Scheduling",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the total time from the submission of a process?",
+   "gold": "Turnaround time is the total time from the submission of a process until its completion.",
+   "topic": "CPU Scheduling",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to cpu scheduling.",
+   "gold": "For example, with three processes of burst 24, 3 and 3 ms arriving together, first-come first-served gives an average waiting time of 17 ms, while shortest job first reduces it to 3 ms.",
+   "topic": "CPU Scheduling",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about cpu scheduling?",
+   "gold": "Students often assume shortest job first is the best policy in every case, but it requires knowing burst lengths in advance and can cause starvation of long jobs.",
+   "topic": "CPU Scheduling",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a race condition?",
+   "gold": "A race condition is a flaw in which the outcome depends on the unpredictable interleaving of operations on shared data.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a flaw in which the outcome depends on the?",
+   "gold": "A race condition is a flaw in which the outcome depends on the unpredictable interleaving of operations on shared data.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a critical section?",
+   "gold": "A critical section is a segment of code that accesses shared resources and must not be executed by more than one thread at a time.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a segment of code that accesses shared resources and?",
+   "gold": "A critical section is a segment of code that accesses shared resources and must not be executed by more than one thread at a time.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a semaphore?",
+   "gold": "A semaphore is an integer variable accessed only through the atomic operations wait and signal and used to control access to shared resources.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as an integer variable accessed only through the atomic operations?",
+   "gold": "A semaphore is an integer variable accessed only through the atomic operations wait and signal and used to control access to shared resources.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a mutex?",
+   "gold": "A mutex is a lock with a single owner that provides mutual exclusion for a critical section.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a lock with a single owner that provides mutual?",
+   "gold": "A mutex is a lock with a single owner that provides mutual exclusion for a critical section.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a monitor?",
+   "gold": "A monitor is a language-level construct that bundles shared data with the procedures that may access it and allows only one thread inside at a time.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a language-level construct that bundles shared data with the?",
+   "gold": "A monitor is a language-level construct that bundles shared data with the procedures that may access it and allows only one thread inside at a time.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to synchronization and semaphores.",
+   "gold": "For example, two threads incrementing a shared counter without a lock can lose updates, because both read the same old value before either writes the new one.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about synchronization and semaphores?",
+   "gold": "A common mistake is to think that a counting semaphore and a mutex are the same; a mutex has an owner and is released by the thread that locked it, while a semaphore has no owner.",
+   "topic": "Synchronization and Semaphores",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a deadlock?",
+   "gold": "A deadlock is a situation in which a set of processes are blocked forever because each holds a resource that another process in the set is waiting for.",
+   "topic": "Deadlocks",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a situation in which a set of processes are?",
+   "gold": "A deadlock is a situation in which a set of processes are blocked forever because each holds a resource that another process in the set is waiting for.",
+   "topic": "Deadlocks",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is mutual exclusion?",
+   "gold": "Mutual exclusion is the deadlock condition stating that at least one resource can be used by only one process at a time.",
+   "topic": "Deadlocks",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the deadlock condition stating that at least one resource?",
+   "gold": "Mutual exclusion is the deadlock condition stating that at least one resource can be used by only one process at a time.",
+   "topic": "Deadlocks",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is circular wait?",
+   "gold": "Circular wait is the deadlock condition in which there exists a cycle of processes, each waiting for a resource held by the next.",
+   "topic": "Deadlocks",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the deadlock condition in which there exists a cycle?",
+   "gold": "Circular wait is the deadlock condition in which there exists a cycle of processes, each waiting for a resource held by the next.",
+   "topic": "Deadlocks",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the banker's algorithm?",
+   "gold": "The banker's algorithm is a deadlock avoidance method that grants a request only if the resulting state is safe.",
+   "topic": "Deadlocks",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a deadlock avoidance method that grants a request only?",
+   "gold": "The banker's algorithm is a deadlock avoidance method that grants a request only if the resulting state is safe.",
+   "topic": "Deadlocks",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a safe state?",
+   "gold": "A safe state is a state in which the system can allocate resources to every process in some order and still avoid deadlock.",
+   "topic": "Deadlocks",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a state in which the system can allocate resources?",
+   "gold": "A safe state is a state in which the system can allocate resources to every process in some order and still avoid deadlock.",
+   "topic": "Deadlocks",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to deadlocks.",
+   "gold": "For example, if process P1 holds a printer and requests a scanner while P2 holds the scanner and requests the printer, both wait forever.",
+   "topic": "Deadlocks",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about deadlocks?",
+   "gold": "Students often believe that an unsafe state is the same as a deadlock, but an unsafe state only means deadlock is possible, not that it has happened.",
+   "topic": "Deadlocks",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is virtual memory?",
+   "gold": "Virtual memory is a technique that lets a process use an address space larger than physical memory by keeping only part of it in RAM.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a technique that lets a process use an address?",
+   "gold": "Virtual memory is a technique that lets a process use an address space larger than physical memory by keeping only part of it in RAM.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is paging?",
+   "gold": "Paging is a memory management scheme that divides the address space into fixed-size pages mapped to physical frames.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a memory management scheme that divides the address space?",
+   "gold": "Paging is a memory management scheme that divides the address space into fixed-size pages mapped to physical frames.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a page table?",
+   "gold": "A page table is the per-process structure that maps virtual page numbers to physical frame numbers.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the per-process structure that maps virtual page numbers to?",
+   "gold": "A page table is the per-process structure that maps virtual page numbers to physical frame numbers.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a page fault?",
+   "gold": "A page fault is a trap raised when a process accesses a page that is not currently in physical memory.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a trap raised when a process accesses a page?",
+   "gold": "A page fault is a trap raised when a process accesses a page that is not currently in physical memory.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is thrashing?",
+   "gold": "Thrashing is a state in which the system spends more time swapping pages in and out than executing useful work.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a state in which the system spends more time?",
+   "gold": "Thrashing is a state in which the system spends more time swapping pages in and out than executing useful work.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the translation lookaside buffer?",
+   "gold": "The translation lookaside buffer is a small hardware cache of recent page table entries that speeds up address translation.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a small hardware cache of recent page table entries?",
+   "gold": "The translation lookaside buffer is a small hardware cache of recent page table entries that speeds up address translation.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to virtual memory and paging.",
+   "gold": "For example, with 4 KB pages a 32-bit virtual address splits into a 20-bit page number and a 12-bit offset.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about virtual memory and paging?",
+   "gold": "A common misconception is that virtual memory means the computer has more RAM; it only creates the illusion of a larger memory and costs speed when pages must be fetched from disk.",
+   "topic": "Virtual Memory and Paging",
+   "kind": "misconception"
+  }
+ ],
+ "ml": [
+  {
+   "question": "What is supervised learning?",
+   "gold": "Supervised learning is the task of learning a function from labelled examples so it can predict the label of new inputs.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the task of learning a function from labelled examples?",
+   "gold": "Supervised learning is the task of learning a function from labelled examples so it can predict the label of new inputs.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is linear regression?",
+   "gold": "Linear regression is a model that predicts a continuous target as a weighted sum of input features plus a bias term.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a model that predicts a continuous target as a?",
+   "gold": "Linear regression is a model that predicts a continuous target as a weighted sum of input features plus a bias term.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the loss function?",
+   "gold": "The loss function is a measure of how far a model's predictions are from the true labels and is minimized during training.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a measure of how far a model's predictions are?",
+   "gold": "The loss function is a measure of how far a model's predictions are from the true labels and is minimized during training.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is gradient descent?",
+   "gold": "Gradient descent is an iterative optimization method that updates parameters in the direction opposite to the gradient of the loss.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as an iterative optimization method that updates parameters in the?",
+   "gold": "Gradient descent is an iterative optimization method that updates parameters in the direction opposite to the gradient of the loss.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the learning rate?",
+   "gold": "The learning rate is the step size that controls how far each gradient descent update moves the parameters.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the step size that controls how far each gradient?",
+   "gold": "The learning rate is the step size that controls how far each gradient descent update moves the parameters.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to supervised learning and linear regression.",
+   "gold": "For example, predicting house price from area and number of rooms is a regression problem fitted by minimizing the mean squared error.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about supervised learning and linear regression?",
+   "gold": "Students often assume that a larger learning rate always trains faster, but a rate that is too large makes the loss oscillate or diverge.",
+   "topic": "Supervised Learning and Linear Regression",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is classification?",
+   "gold": "Classification is a supervised task whose target is a discrete class label rather than a continuous value.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a supervised task whose target is a discrete class?",
+   "gold": "Classification is a supervised task whose target is a discrete class label rather than a continuous value.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is logistic regression?",
+   "gold": "Logistic regression is a classification model that passes a weighted sum of features through the sigmoid function to output a probability.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a classification model that passes a weighted sum of?",
+   "gold": "Logistic regression is a classification model that passes a weighted sum of features through the sigmoid function to output a probability.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the sigmoid function?",
+   "gold": "The sigmoid function is a smooth curve that maps any real number into the interval between zero and one.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a smooth curve that maps any real number into?",
+   "gold": "The sigmoid function is a smooth curve that maps any real number into the interval between zero and one.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a decision boundary?",
+   "gold": "A decision boundary is the surface in feature space where the model's predicted probability equals the classification threshold.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the surface in feature space where the model's predicted?",
+   "gold": "A decision boundary is the surface in feature space where the model's predicted probability equals the classification threshold.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is cross-entropy loss?",
+   "gold": "Cross-entropy loss is the loss that penalizes confident wrong probability predictions and is used to train classifiers.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the loss that penalizes confident wrong probability predictions and?",
+   "gold": "Cross-entropy loss is the loss that penalizes confident wrong probability predictions and is used to train classifiers.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to logistic regression and classification.",
+   "gold": "For example, an email filter can estimate the probability that a message is spam from word counts and mark it as spam above a threshold of 0.5.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about logistic regression and classification?",
+   "gold": "A common mistake is to think that logistic regression is a regression method for continuous targets; despite its name it is used for classification.",
+   "topic": "Logistic Regression and Classification",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is overfitting?",
+   "gold": "Overfitting is a condition in which a model fits noise in the training data and therefore performs poorly on unseen data.",
+   "topic": "Overfitting and Regularization",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a condition in which a model fits noise in?",
+   "gold": "Overfitting is a condition in which a model fits noise in the training data and therefore performs poorly on unseen data.",
+   "topic": "Overfitting and Regularization",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is underfitting?",
+   "gold": "Underfitting is a condition in which a model is too simple to capture the pattern in the data and performs poorly even on training data.",
+   "topic": "Overfitting and Regularization",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a condition in which a model is too simple?",
+   "gold": "Underfitting is a condition in which a model is too simple to capture the pattern in the data and performs poorly even on training data.",
+   "topic": "Overfitting and Regularization",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is regularization?",
+   "gold": "Regularization is a technique that adds a penalty on model complexity to the loss to reduce overfitting.",
+   "topic": "Overfitting and Regularization",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a technique that adds a penalty on model complexity?",
+   "gold": "Regularization is a technique that adds a penalty on model complexity to the loss to reduce overfitting.",
+   "topic": "Overfitting and Regularization",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is cross-validation?",
+   "gold": "Cross-validation is a procedure that repeatedly splits data into training and validation folds to estimate how well a model generalizes.",
+   "topic": "Overfitting and Regularization",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a procedure that repeatedly splits data into training and?",
+   "gold": "Cross-validation is a procedure that repeatedly splits data into training and validation folds to estimate how well a model generalizes.",
+   "topic": "Overfitting and Regularization",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the bias-variance tradeoff?",
+   "gold": "The bias-variance tradeoff is the tension between a model that is too simple, with high bias, and one that is too flexible, with high variance.",
+   "topic": "Overfitting and Regularization",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the tension between a model that is too simple,?",
+   "gold": "The bias-variance tradeoff is the tension between a model that is too simple, with high bias, and one that is too flexible, with high variance.",
+   "topic": "Overfitting and Regularization",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to overfitting and regularization.",
+   "gold": "For example, a degree-15 polynomial can pass through every training point yet swing wildly between them, while a degree-2 polynomial generalizes better.",
+   "topic": "Overfitting and Regularization",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about overfitting and regularization?",
+   "gold": "Students often believe that high training accuracy means a good model, but only performance on held-out data shows whether the model generalizes.",
+   "topic": "Overfitting and Regularization",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a decision tree?",
+   "gold": "A decision tree is a model that predicts by asking a sequence of feature-based questions arranged as a tree.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a model that predicts by asking a sequence of?",
+   "gold": "A decision tree is a model that predicts by asking a sequence of feature-based questions arranged as a tree.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is entropy?",
+   "gold": "Entropy is a measure of the impurity or uncertainty of the class labels in a set of examples.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a measure of the impurity or uncertainty of the?",
+   "gold": "Entropy is a measure of the impurity or uncertainty of the class labels in a set of examples.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is information gain?",
+   "gold": "Information gain is the reduction in entropy obtained by splitting a set of examples on a feature.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the reduction in entropy obtained by splitting a set?",
+   "gold": "Information gain is the reduction in entropy obtained by splitting a set of examples on a feature.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a random forest?",
+   "gold": "A random forest is an ensemble of decision trees trained on bootstrap samples with random feature subsets, whose predictions are averaged or voted.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as an ensemble of decision trees trained on bootstrap samples?",
+   "gold": "A random forest is an ensemble of decision trees trained on bootstrap samples with random feature subsets, whose predictions are averaged or voted.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is boosting?",
+   "gold": "Boosting is an ensemble method that trains models sequentially, each one focusing on the examples the previous models got wrong.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as an ensemble method that trains models sequentially, each one?",
+   "gold": "Boosting is an ensemble method that trains models sequentially, each one focusing on the examples the previous models got wrong.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to decision trees and ensembles.",
+   "gold": "For example, a loan tree might first ask whether income is above a threshold and then whether the applicant has a prior default.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about decision trees and ensembles?",
+   "gold": "A common misconception is that deeper trees are always more accurate, whereas very deep trees memorize the training set and overfit.",
+   "topic": "Decision Trees and Ensembles",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is accuracy?",
+   "gold": "Accuracy is the fraction of all predictions that are correct.",
+   "topic": "Evaluation Metrics",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the fraction of all predictions that are correct?",
+   "gold": "Accuracy is the fraction of all predictions that are correct.",
+   "topic": "Evaluation Metrics",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is precision?",
+   "gold": "Precision is the fraction of predicted positives that are actually positive.",
+   "topic": "Evaluation Metrics",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the fraction of predicted positives that are actually positive?",
+   "gold": "Precision is the fraction of predicted positives that are actually positive.",
+   "topic": "Evaluation Metrics",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is recall?",
+   "gold": "Recall is the fraction of actual positives that the model correctly identifies.",
+   "topic": "Evaluation Metrics",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the fraction of actual positives that the model correctly?",
+   "gold": "Recall is the fraction of actual positives that the model correctly identifies.",
+   "topic": "Evaluation Metrics",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the f1 score?",
+   "gold": "The F1 score is the harmonic mean of precision and recall.",
+   "topic": "Evaluation Metrics",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the harmonic mean of precision and recall?",
+   "gold": "The F1 score is the harmonic mean of precision and recall.",
+   "topic": "Evaluation Metrics",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a confusion matrix?",
+   "gold": "A confusion matrix is a table that counts true positives, false positives, true negatives and false negatives.",
+   "topic": "Evaluation Metrics",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a table that counts true positives, false positives, true?",
+   "gold": "A confusion matrix is a table that counts true positives, false positives, true negatives and false negatives.",
+   "topic": "Evaluation Metrics",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to evaluation metrics.",
+   "gold": "For example, a model that flags 10 transactions as fraud and is right on 8 has a precision of 0.8, and if there were 16 frauds in total its recall is 0.5.",
+   "topic": "Evaluation Metrics",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about evaluation metrics?",
+   "gold": "Students often assume accuracy is enough, but on a dataset with one percent positives a model that always predicts negative scores ninety-nine percent accuracy and is useless.",
+   "topic": "Evaluation Metrics",
+   "kind": "misconception"
+  }
+ ],
+ "dsa": [
+  {
+   "question": "What is an array?",
+   "gold": "An array is a contiguous block of memory that stores elements of the same type and supports constant-time access by index.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a contiguous block of memory that stores elements of?",
+   "gold": "An array is a contiguous block of memory that stores elements of the same type and supports constant-time access by index.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a linked list?",
+   "gold": "A linked list is a sequence of nodes in which each node stores a value and a reference to the next node.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a sequence of nodes in which each node stores?",
+   "gold": "A linked list is a sequence of nodes in which each node stores a value and a reference to the next node.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is amortized analysis?",
+   "gold": "Amortized analysis is a method that averages the cost of a sequence of operations to show that an occasional expensive operation is cheap overall.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a method that averages the cost of a sequence?",
+   "gold": "Amortized analysis is a method that averages the cost of a sequence of operations to show that an occasional expensive operation is cheap overall.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a dynamic array?",
+   "gold": "A dynamic array is an array that grows by allocating a larger block and copying elements when it becomes full.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as an array that grows by allocating a larger block?",
+   "gold": "A dynamic array is an array that grows by allocating a larger block and copying elements when it becomes full.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to arrays and linked lists.",
+   "gold": "For example, inserting at the front of an array of n elements shifts all n of them, while inserting at the head of a linked list takes constant time.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about arrays and linked lists?",
+   "gold": "Students often think linked lists are always faster for insertion, but finding the insertion point costs linear time and poor cache locality makes them slower in practice.",
+   "topic": "Arrays and Linked Lists",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a stack?",
+   "gold": "A stack is a last-in first-out collection that supports push and pop at one end.",
+   "topic": "Stacks and Queues",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a last-in first-out collection that supports push and pop?",
+   "gold": "A stack is a last-in first-out collection that supports push and pop at one end.",
+   "topic": "Stacks and Queues",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a queue?",
+   "gold": "A queue is a first-in first-out collection that adds items at the rear and removes them from the front.",
+   "topic": "Stacks and Queues",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a first-in first-out collection that adds items at the?",
+   "gold": "A queue is a first-in first-out collection that adds items at the rear and removes them from the front.",
+   "topic": "Stacks and Queues",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a deque?",
+   "gold": "A deque is a double-ended queue that allows insertion and removal at both ends.",
+   "topic": "Stacks and Queues",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a double-ended queue that allows insertion and removal at?",
+   "gold": "A deque is a double-ended queue that allows insertion and removal at both ends.",
+   "topic": "Stacks and Queues",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a priority queue?",
+   "gold": "A priority queue is a collection in which the element with the highest priority is removed first, commonly implemented with a binary heap.",
+   "topic": "Stacks and Queues",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a collection in which the element with the highest?",
+   "gold": "A priority queue is a collection in which the element with the highest priority is removed first, commonly implemented with a binary heap.",
+   "topic": "Stacks and Queues",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to stacks and queues.",
+   "gold": "For example, a stack checks balanced parentheses by pushing each opening bracket and popping when a closing bracket appears.",
+   "topic": "Stacks and Queues",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about stacks and queues?",
+   "gold": "A common mistake is to confuse a priority queue with a sorted list; a heap only guarantees the top element, not a fully ordered sequence.",
+   "topic": "Stacks and Queues",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a binary search tree?",
+   "gold": "A binary search tree is a binary tree in which every node's left subtree holds smaller keys and its right subtree holds larger keys.",
+   "topic": "Binary Search Trees",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a binary tree in which every node's left subtree?",
+   "gold": "A binary search tree is a binary tree in which every node's left subtree holds smaller keys and its right subtree holds larger keys.",
+   "topic": "Binary Search Trees",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is tree height?",
+   "gold": "Tree height is the number of edges on the longest path from the root to a leaf.",
+   "topic": "Binary Search Trees",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the number of edges on the longest path from?",
+   "gold": "Tree height is the number of edges on the longest path from the root to a leaf.",
+   "topic": "Binary Search Trees",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is an avl tree?",
+   "gold": "An AVL tree is a self-balancing binary search tree in which the heights of the two subtrees of any node differ by at most one.",
+   "topic": "Binary Search Trees",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a self-balancing binary search tree in which the heights?",
+   "gold": "An AVL tree is a self-balancing binary search tree in which the heights of the two subtrees of any node differ by at most one.",
+   "topic": "Binary Search Trees",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is inorder traversal?",
+   "gold": "Inorder traversal is a traversal that visits the left subtree, then the node, then the right subtree, and yields keys in sorted order for a binary search tree.",
+   "topic": "Binary Search Trees",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a traversal that visits the left subtree, then the?",
+   "gold": "Inorder traversal is a traversal that visits the left subtree, then the node, then the right subtree, and yields keys in sorted order for a binary search tree.",
+   "topic": "Binary Search Trees",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to binary search trees.",
+   "gold": "For example, inserting the keys 1, 2, 3, 4 in sorted order into an unbalanced binary search tree produces a chain of height 3.",
+   "topic": "Binary Search Trees",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about binary search trees?",
+   "gold": "Students often claim that search in a binary search tree is always logarithmic, but without balancing it degrades to linear time.",
+   "topic": "Binary Search Trees",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a hash table?",
+   "gold": "A hash table is a data structure that maps keys to array positions using a hash function to support average constant-time lookup.",
+   "topic": "Hashing",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a data structure that maps keys to array positions?",
+   "gold": "A hash table is a data structure that maps keys to array positions using a hash function to support average constant-time lookup.",
+   "topic": "Hashing",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a hash function?",
+   "gold": "A hash function is a function that converts a key into an integer index, ideally spreading keys uniformly.",
+   "topic": "Hashing",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a function that converts a key into an integer?",
+   "gold": "A hash function is a function that converts a key into an integer index, ideally spreading keys uniformly.",
+   "topic": "Hashing",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a collision?",
+   "gold": "A collision is the event in which two different keys hash to the same index.",
+   "topic": "Hashing",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the event in which two different keys hash to?",
+   "gold": "A collision is the event in which two different keys hash to the same index.",
+   "topic": "Hashing",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is chaining?",
+   "gold": "Chaining is a collision resolution method in which each table slot holds a linked list of the entries that hash to it.",
+   "topic": "Hashing",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a collision resolution method in which each table slot?",
+   "gold": "Chaining is a collision resolution method in which each table slot holds a linked list of the entries that hash to it.",
+   "topic": "Hashing",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is the load factor?",
+   "gold": "The load factor is the ratio of stored entries to table slots and controls when a hash table should be resized.",
+   "topic": "Hashing",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as the ratio of stored entries to table slots and?",
+   "gold": "The load factor is the ratio of stored entries to table slots and controls when a hash table should be resized.",
+   "topic": "Hashing",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to hashing.",
+   "gold": "For example, a table with 10 slots storing 25 keys has a load factor of 2.5, so chains average 2.5 entries.",
+   "topic": "Hashing",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about hashing?",
+   "gold": "A common misconception is that hash table operations are always constant time, whereas in the worst case, with many collisions, they take linear time.",
+   "topic": "Hashing",
+   "kind": "misconception"
+  },
+  {
+   "question": "What is a graph?",
+   "gold": "A graph is a set of vertices connected by edges that may be directed or undirected.",
+   "topic": "Graph Traversal",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a set of vertices connected by edges that may?",
+   "gold": "A graph is a set of vertices connected by edges that may be directed or undirected.",
+   "topic": "Graph Traversal",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is breadth-first search?",
+   "gold": "Breadth-first search is a traversal that explores all vertices at distance k before any vertex at distance k plus one, using a queue.",
+   "topic": "Graph Traversal",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a traversal that explores all vertices at distance k?",
+   "gold": "Breadth-first search is a traversal that explores all vertices at distance k before any vertex at distance k plus one, using a queue.",
+   "topic": "Graph Traversal",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is depth-first search?",
+   "gold": "Depth-first search is a traversal that follows a path as deep as possible before backtracking, using a stack or recursion.",
+   "topic": "Graph Traversal",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a traversal that follows a path as deep as?",
+   "gold": "Depth-first search is a traversal that follows a path as deep as possible before backtracking, using a stack or recursion.",
+   "topic": "Graph Traversal",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is an adjacency list?",
+   "gold": "An adjacency list is a graph representation that stores, for each vertex, the list of its neighbours.",
+   "topic": "Graph Traversal",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a graph representation that stores, for each vertex, the?",
+   "gold": "An adjacency list is a graph representation that stores, for each vertex, the list of its neighbours.",
+   "topic": "Graph Traversal",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "What is a topological order?",
+   "gold": "A topological order is a linear ordering of the vertices of a directed acyclic graph in which every edge points forward.",
+   "topic": "Graph Traversal",
+   "kind": "term"
+  },
+  {
+   "question": "Which concept is described as a linear ordering of the vertices of a directed?",
+   "gold": "A topological order is a linear ordering of the vertices of a directed acyclic graph in which every edge points forward.",
+   "topic": "Graph Traversal",
+   "kind": "paraphrase"
+  },
+  {
+   "question": "Give an example related to graph traversal.",
+   "gold": "For example, breadth-first search finds the fewest-hop route between two stations in an unweighted metro map.",
+   "topic": "Graph Traversal",
+   "kind": "example"
+  },
+  {
+   "question": "What is a common misconception about graph traversal?",
+   "gold": "Students often assume that depth-first search finds shortest paths, but only breadth-first search guarantees the fewest edges in an unweighted graph.",
+   "topic": "Graph Traversal",
+   "kind": "misconception"
+  }
+ ]
+}

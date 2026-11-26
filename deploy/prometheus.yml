@@ -1,0 +1,5 @@
+global: { scrape_interval: 15s }
+scrape_configs:
+  - job_name: coprof-api
+    metrics_path: /metrics
+    dns_sd_configs: [{ names: [api], type: A, port: 8000 }]   # every replica

@@ -1,0 +1,49 @@
+[
+ {
+  "key": "os",
+  "title": "Operating Systems",
+  "code": "CS301",
+  "files": [
+   "textbook.pdf",
+   "notes.docx",
+   "slides.pptx"
+  ],
+  "topics": [
+   "Processes and Threads",
+   "CPU Scheduling",
+   "Synchronization and Semaphores",
+   "Deadlocks",
+   "Virtual Memory and Paging"
+  ]
+ },
+ {
+  "key": "ml",
+  "title": "Machine Learning Fundamentals",
+  "code": "CS402",
+  "files": [
+   "textbook.pdf"
+  ],
+  "topics": [
+   "Supervised Learning and Linear Regression",
+   "Logistic Regression and Classification",
+   "Overfitting and Regularization",
+   "Decision Trees and Ensembles",
+   "Evaluation Metrics"
+  ]
+ },
+ {
+  "key": "dsa",
+  "title": "Data Structures and Algorithms",
+  "code": "CS201",
+  "files": [
+   "textbook.pdf"
+  ],
+  "topics": [
+   "Arrays and Linked Lists",
+   "Stacks and Queues",
+   "Binary Search Trees",
+   "Hashing",
+   "Graph Traversal"
+  ]
+ }
+]
