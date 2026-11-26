@@ -10,3 +10,5 @@ venv/
 .venv/
 node_modules/
 *.bak
+data/*.db-shm
+data/*.db-wal
